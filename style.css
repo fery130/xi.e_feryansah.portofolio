@@ -1,0 +1,166 @@
+/* Styling Dasar */
+body {
+    font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+    color: #140f0f;
+    background-color: #f8f8f8;
+    scroll-behavior: smooth; /* Smooth scrolling saat klik link navigasi */
+}
+
+/* Navigasi Bar */
+nav {
+    background-color: #1d3e61; /* Biru terang untuk nav bar */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky; /* Agar nav bar tetap di atas saat scroll */
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #0669d3; /* Warna hover */
+}
+
+/* HEADER / HOME SECTION - PERUBAHAN BACKGROUND */
+header {
+    /* Menggunakan IMG_3039.jpg sebagai background */
+    background-image: linear-gradient(rgba(0, 187, 255, 0.479), rgba(0, 0, 0, 0.6)), url('IMG_3039.jpg');
+    background-size: cover; /* Memastikan gambar menutupi seluruh area header */
+    background-position: center; /* Memposisikan gambar di tengah */
+    background-attachment: fixed; /* Membuat gambar latar belakang diam saat di-scroll (efek parallax) */
+
+    color: white;
+    padding: 100px 20px; /* Padding lebih besar agar gambar lebih terlihat */
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin-bottom: 5px;
+    font-size: 2.8em;
+    letter-spacing: 1px;
+    /* Tambahkan efek agar teks lebih menonjol di atas gambar */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+header p {
+    font-size: 1.2em;
+    font-weight: 300;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+main {
+    padding: 30px 20px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+section {
+    background-color: rgb(255, 255, 255);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #0669d3; /* Biru sedang */
+    border-bottom: 3px solid #007bff;
+    padding-bottom: 10px;
+    margin-top: 0;
+    font-size: 1.8em;
+}
+
+/* Styling Gambar Umum */
+.responsive-img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Styling khusus untuk gambar agar jadi lingkaran (di section #inspirasi) */
+#inspirasi .responsive-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #007bff;
+    box-shadow: 0 0 0 10px rgba(0, 123, 255, 0.2);
+}
+
+figcaption {
+    text-align: center;
+    font-size: 0.95em;
+    color: #666;
+    margin-top: 15px;
+    font-style: italic;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #eaf3ff; /* Latar belakang biru muda */
+    margin-bottom: 10px;
+    padding: 12px;
+    border-left: 4px solid #007bff;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+/* Styling Ikon Kontak */
+.social-icons {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.social-icons a {
+    color: #007bff;
+    font-size: 30px;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    opacity: 0.8;
+}
+
+/* Warna spesifik untuk ikon */
+.social-icons .fa-whatsapp { color: #25D366; }
+.social-icons .fa-instagram { color: #E4405F; }
+.social-icons .fa-phone-alt { color: #34B7F1; }
+.social-icons .fa-linkedin { color: #0A66C2; }
+
+.contact-info p {
+    margin-bottom: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #252525;
+    color: white;
+    font-size: 1em;
+}
